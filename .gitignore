@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+/references/knowledge.md
+/references/index.md

@@ -1,0 +1,6 @@
+interface:
+  display_name: "开启检索增强"
+  short_description: "核对官方样题；未收录时主动查证并给出答案或查找路径。"
+  default_prompt: "用 $csc-ai-literacy-quiz 解答我发来的竞赛题；样题未命中时先快速检索权威来源，查不到先给具体路径，再继续查证。"
+policy:
+  allow_implicit_invocation: true
